@@ -1,0 +1,6 @@
+echo ".env
+token.pickle
+*.gguf
+__pycache__
+.venv
+node_modules" > .gitignore
